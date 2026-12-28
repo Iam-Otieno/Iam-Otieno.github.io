@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John Otieno | Research &amp; Data Scientist</title>
+<meta name="description" content="John Otieno is a Research and Data Scientist in Nairobi City, Kenya. He builds self-updating data pipelines, dashboards and monitoring systems for public health, humanitarian and sustainability work.">
+<meta property="og:title" content="John Otieno | Research &amp; Data Scientist">
+<meta property="og:description" content="From uncertainty to evidence to decision. Pipelines, dashboards and monitoring systems with the limits written down.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2310243A'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23F2A93B'%3EJO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="#top">John Otieno</a>
+    <nav aria-label="Main">
+      <a href="#work">Projects</a>
+      <a href="#approach">How I work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a class="nav-cta" href="#contact">Contact me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="role">Research and data scientist in Nairobi</p>
+      <h1>I turn messy data into decisions people can act on.</h1>
+      <p class="lead">I build pipelines that update themselves, dashboards you can read in a minute, and monitoring systems for public health, humanitarian and sustainability work. Every project below also says where it falls short.</p>
+      <p class="cta">
+        <a class="btn primary" href="#work">Browse the projects</a>
+        <a class="btn ghost" href="https://drc-ebola-bundibugyo-hdx-pipeline.streamlit.app/">Open the live Ebola tracker</a>
+      </p>
+    </div>
+    <figure class="frame">
+      <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span>drc-ebola-bundibugyo-hdx-pipeline.streamlit.app</span></div>
+      <a class="frame-shot" href="https://drc-ebola-bundibugyo-hdx-pipeline.streamlit.app/" aria-label="Open the live Ebola tracker">
+        <img src="images/ebola-dashboard.png" alt="My live Ebola dashboard: 13,759 confirmed cases, 6,917 deaths, a 50.3% fatality rate and 59 new cases a day" onerror="this.parentNode.classList.add('noimg');this.remove()">
+      </a>
+      <figcaption><span class="pulse" aria-hidden="true"></span>Live and refreshed daily. Figures shown are from 21 December 2026.</figcaption>
+    </figure>
+  </div>
+  <ul class="proof">
+    <li><strong>8 projects</strong><span>across health, humanitarian and sustainability work</span></li>
+    <li><strong>3 systems that update themselves</strong><span>every day, without anyone pressing a button</span></li>
+    <li><strong>Python, SQL, Power BI, Excel</strong><span>plus Streamlit, Docker and GitHub Actions</span></li>
+    <li><strong>Open to new roles</strong><span>in research, MEAL and data analysis</span></li>
+  </ul>
+</section>
+
+<section class="work" id="work">
+  <div class="section-head">
+    <h2>Projects</h2>
+    <p>Open any card for the problem, what I built and the limits.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filter projects"><button type="button" class="filter" data-filter="all" aria-pressed="true">All</button><button type="button" class="filter" data-filter="dashboards" aria-pressed="false">Dashboards</button><button type="button" class="filter" data-filter="pipelines" aria-pressed="false">Pipelines</button><button type="button" class="filter" data-filter="models" aria-pressed="false">Models and tools</button><button type="button" class="filter" data-filter="meal" aria-pressed="false">MEAL systems</button><button type="button" class="filter" data-filter="research" aria-pressed="false">Research</button></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid">
+    <article class="card feat" data-cat="dashboards pipelines">
+      <div class="thumb art-dash"><img src="images/ebola-dashboard.png" alt="The live Ebola dashboard showing confirmed cases, deaths, fatality rate and seven day velocity" loading="lazy" onerror="this.remove()"><span class="status live">Live</span></div>
+      <div class="card-body">
+        <h3>DRC Bundibugyo Ebola tracker</h3>
+        <p class="sum">A pipeline and dashboard that follow confirmed cases and deaths in the DRC outbreak, refreshed every day.</p>
+        <ul class="chips"><li>Python</li><li>pandas</li><li>Streamlit</li><li>GitHub Actions</li><li>HDX</li></ul>
+        <button class="open" type="button" aria-haspopup="dialog">Read the case study</button>
+      </div>
+      <div class="case" hidden>
+        <h3>DRC Bundibugyo Ebola tracker</h3>
+        <p class="case-meta"><span class="status live">Live</span><span class="case-stack">Python, pandas, Streamlit, GitHub Actions, HDX</span></p>
+        <h4>The problem</h4><p>Every Ebola outbreak carries a risk of wider spread, and responders need a daily view of confirmed cases and of which health zones carry the biggest burden.</p><h4>What I built</h4><p>A pipeline that downloads the OCHA dataset from the Humanitarian Data Exchange every day at 03:00 East Africa Time, cleans it, works out daily change and a 7-day growth rate, and flags reporting gaps and downward revisions. A Streamlit dashboard shows the national trend and a health zone breakdown.</p><h4>What went wrong, and what I did about it</h4><p>The source data holds a national total and the health zones. My first version added both together, so every number was double. A review that compared my totals with published figures caught it. I traced the cause to the two geographic levels in the data and fixed it so headline figures come from the national row only. The fix is in the repository history.</p><h4>Latest figures</h4><p>As of 21 December 2026 the data showed 13,759 confirmed cases and 6,917 confirmed deaths, a fatality rate of 50.3%. Bunia is the most affected health zone with 2,315 confirmed cases.</p><h4>Limits</h4><p>These figures are reported cases, so they lag real infections, and health zone deaths do not add up to the national total in the source.</p>
+        <div class="case-links"><a class="btn small" href="https://drc-ebola-bundibugyo-hdx-pipeline.streamlit.app/">Open the dashboard</a><a class="btn small" href="https://github.com/Iam-Otieno/ebola_hdx_pipeline">View the code</a></div>
+      </div>
+    </article>
+    <article class="card feat wide" data-cat="research dashboards meal">
+      <div class="thumb art-map"><span class="status ">Delivered</span></div>
+      <div class="card-body">
+        <h3>Public transport market research for a mobility platform</h3>
+        <p class="sum">Field research, a stakeholder map, a feedback system and dashboards to test whether a ride platform could work in Kisumu.</p>
+        <ul class="chips"><li>Surveys</li><li>Interviews</li><li>Focus groups</li><li>Stakeholder mapping</li><li>Google Sheets</li></ul>
+        <button class="open" type="button" aria-haspopup="dialog">Read the case study</button>
+      </div>
+      <div class="case" hidden>
+        <h3>Public transport market research for a mobility platform</h3>
+        <p class="case-meta"><span class="status ">Delivered</span><span class="case-stack">Surveys, Interviews, Focus groups, Stakeholder mapping, Google Sheets</span></p>
+        <h4>At a glance</h4><ul><li>Role: Market Research and Insights Lead, 2025 to March 2026</li><li>Where: Kisumu and Nairobi</li><li>Team: 10 research assistants</li><li>Evidence: surveys, 20 key informant interviews, 14 focus groups, 5 in-depth interviews</li><li>Outputs: executive analysis, go-to-market strategy, stakeholder map and brief, feedback and complaints system, Google Sheets dashboards</li></ul><h4>The question</h4><p>Can a ride platform work in Kisumu? Passenger demand is only part of the answer. It also depends on driver economics, local networks and regulation.</p><h4>Key numbers</h4><ul><li>Commuters surveyed (early exploratory sample, n = 29): boda boda 76%, matatu 66%, tuk-tuk 55%, ride-hailing apps 17%.</li><li>Median fare KES 150, mean about KES 164, range KES 100 to 350.</li><li>Most trips fall within 2 to 10 km, so Kisumu is compact and low margin, not a smaller Nairobi.</li><li>Competitors charged about KES 35 per km. Drivers put the viable rate closer to KES 50 per km.</li><li>My review scored the draft go-to-market strategy 7.5 out of 10 for fit with the field findings.</li></ul><h4>What the research pointed to</h4><ul><li>A fare is not what a driver keeps. Fuel, maintenance, unpaid pickups and waiting all cut earnings.</li><li>Drivers who feel squeezed may take app passengers off the platform.</li><li>Earlier platforms may have struggled because drivers dropped off, not because demand was weak.</li><li>Competing on price alone looks weak. Fair driver pay, local partnerships and association support look stronger.</li></ul><h4>Changing method in the field</h4><ul><li>Taxi association chairperson: I turned the survey into a key informant interview.</li><li>About 20 operators at a taxi rank: I ran a focus group instead of 20 questionnaires.</li><li>Five of them: I followed up with individual interviews on things people may not say in a group.</li></ul><h4>Stakeholder map</h4><p>14 groups, from the transport regulator and county government to drivers, associations, commuters and the company&#x27;s own teams. Each has a role, influence, interest, engagement plan and risk score. The overall index is an internal exposure measure, not a prediction of failure.</p><h4>Research-to-Decision Framework</h4><p>The method behind the work: 11 stages from the decision problem to monitoring and learning, run as a loop. It is a framework in development, not a validated model.</p><h4>Limits</h4><p>The commuter figures come from a small exploratory sample of 29, so they show patterns, not representative estimates. The findings apply to Kisumu only. The points above are what the research indicated, not measured effects. Which recommendations the company adopted is not shown.</p>
+        <div class="case-links"></div>
+      </div>
+    </article>
+    <article class="card" data-cat="dashboards meal">
+      <div class="thumb art-dash"><img src="images/biogas-dashboard.png" alt="The biogas and farm ecosystem dashboard with filters and headline figures" loading="lazy" onerror="this.remove()"><span class="status ">Delivered</span></div>
+      <div class="card-body">
+        <h3>Biogas unit monitoring and reporting system</h3>
+        <p class="sum">A form, workbook and dashboard that show how much waste goes into biogas digesters and how much gas comes out.</p>
+        <ul class="chips"><li>Google Forms</li><li>Google Sheets</li><li>Data validation</li><li>Dashboard</li></ul>
+        <button class="open" type="button" aria-haspopup="dialog">Read the case study</button>
+      </div>
+      <div class="case" hidden>
+        <h3>Biogas unit monitoring and reporting system</h3>
+        <p class="case-meta"><span class="status ">Delivered</span><span class="case-stack">Google Forms, Google Sheets, Data validation, Dashboard</span></p>
+        <h4>The problem</h4><p>A university bioeconomy unit runs several biogas digesters fed with organic waste. The unit needed a dependable record of waste collected, feedstock fed and gas supplied, day by day and week by week, so that a monthly report did not mean piecing numbers together by hand.</p><h4>What I built</h4><p>Field staff log feedstock, water and meter readings on a phone form. The data flows into a workbook that checks entries, splits them into separate tables for production, inputs, supply, waste collection and crops, and feeds a dashboard and a weekly supply report. The dashboard has filters for unit section, year and month that update all four tables at once, with headline figures for gas supplied, gas produced against the feedstock fed, organic waste sourced and crop sales. The weekly report shows output by digester, each unit&#x27;s share of the total and the daily run rate.</p><h4>What it found</h4><p>In the first five weeks of the report, the smaller 12 cubic metre digester supplied about 82% of the gas, and the 24 cubic metre unit sat idle or unrecorded for over 20 days. The report also caught a meter reading that had been typed wrongly, and it recommended a fixed daily reading time with a second person countersigning.</p><h4>Limits</h4><p>The figures come from a short period of logged readings (for example seven digester runs and three waste batches), so they show how the system works more than long-run performance, and they depend on staff entering readings correctly. This page shows no staff names.</p>
+        <div class="case-links"></div>
+      </div>
+    </article>
+    <article class="card" data-cat="dashboards">
+      <div class="thumb art-map"><span class="status ">Internal tool</span></div>
+      <div class="card-body">
+        <h3>Member distribution map by county</h3>
+        <p class="sum">A map of where an organisation&#x27;s members and waste actors are, county by county.</p>
+        <ul class="chips"><li>Python</li><li>Streamlit</li><li>pandas</li><li>County map</li></ul>
+        <button class="open" type="button" aria-haspopup="dialog">Read the case study</button>
+      </div>
+      <div class="case" hidden>
+        <h3>Member distribution map by county</h3>
+        <p class="case-meta"><span class="status ">Internal tool</span><span class="case-stack">Python, Streamlit, pandas, County map</span></p>
+        <h4>The problem</h4><p>Leadership at a Kenyan producer responsibility organisation wanted to see how its members and waste actors are spread across the counties, and the answer sat in separate records that took time to read together.</p><h4>What I built</h4><p>A Streamlit app that maps members and waste actors by county, with 2019 census population alongside. I added the actors layer on my own after the first request. Membership staff now open the app and see the spread at a glance instead of working through a series of files, and the work was presented to the leadership team and approved.</p><h4>Limits</h4><p>Waste collector data is not in the map yet because I could not get it. The app runs on internal records, so this site shows no figures, names or screenshots.</p>
+        <div class="case-links"></div>
+      </div>
+    </article>
+    <article class="card" data-cat="meal pipelines">
+      <div class="thumb art-meal"><span class="status live">Live</span></div>
+      <div class="card-body">
+        <h3>Attendance and MEAL tracker for a training cohort</h3>
+        <p class="sum">Daily check-ins for a 57-person cohort, with a daily key word that flags anomalies and a status that shows who needs a follow-up.</p>
+        <ul class="chips"><li>Tally</li><li>Google Sheets</li><li>Apps Script</li><li>Google Drive</li></ul>
+        <button class="open" type="button" aria-haspopup="dialog">Read the case study</button>
+      </div>
+      <div class="case" hidden>
+        <h3>Attendance and MEAL tracker for a training cohort</h3>
+        <p class="case-meta"><span class="status live">Live</span><span class="case-stack">Tally, Google Sheets, Apps Script, Google Drive</span></p>
+        <h4>The problem</h4><p>Manual attendance sheets take time to maintain, small differences in how a name is typed quietly break the totals, and a trainer only learns who is slipping after the course has ended.</p><h4>What I built</h4><p>A daily check-in system for a cohort of 57 participants. A dashboard sheet issues the day&#x27;s check-in link, token and QR code, and I set a new word each day as a key. After scanning the code, participants must enter that word on the form, and a word that is wrong by even one letter is flagged as an anomaly, which helps catch check-ins from people who are not in the room. A script then cleans the typed names, matches them to the roster, updates each person&#x27;s days attended and attendance percentage, and saves a PDF snapshot of the day to Google Drive. The roster adds a progress bar and a participation status (pass, average or missed chance) against set thresholds, so the trainer can see who needs a follow-up while the course is still running.</p><h4>Limits</h4><p>The script ignores spacing and capital letters but cannot fix a misspelled name, so those entries still need a manual check. The public code holds placeholders only, with no names or folder IDs, and this site shows no participant data.</p>
+        <div class="case-links"><a class="btn small" href="https://github.com/Iam-Otieno/Automated-attendance-meal-pipeline">View the code</a></div>
+      </div>
+    </article>
+    <article class="card" data-cat="models">
+      <div class="thumb art-model"><img src="images/diabetes-api.png" alt="The FastAPI documentation page for the diabetes prediction endpoint" loading="lazy" onerror="this.remove()"><span class="status ">Open source</span></div>
+      <div class="card-body">
+        <h3>Diabetes progression score predictor</h3>
+        <p class="sum">A model served as an API in a Docker container, taken from raw data to a working endpoint.</p>
+        <ul class="chips"><li>Python</li><li>scikit-learn</li><li>FastAPI</li><li>Docker</li></ul>
+        <button class="open" type="button" aria-haspopup="dialog">Read the case study</button>
+      </div>
+      <div class="case" hidden>
+        <h3>Diabetes progression score predictor</h3>
+        <p class="case-meta"><span class="status ">Open source</span><span class="case-stack">Python, scikit-learn, FastAPI, Docker</span></p>
+        <h4>The problem</h4><p>A trained model is only useful once someone else can call it. I wanted to take a model from raw data to a service, end to end.</p><h4>What I built</h4><p>A random forest model trained on scikit-learn&#x27;s built-in diabetes dataset (442 patients, 10 standardised measurements) that predicts a disease progression score. It is served through a FastAPI endpoint and packaged with Docker. On a held-out 20% of the data it explains about 46% of the variation in the score (R-squared 0.46).</p><h4>Limits</h4><p>This is a teaching dataset and the score measures progression one year after baseline, not a diagnosis. It is a demonstration of the workflow, not a clinical tool.</p>
+        <div class="case-links"><a class="btn small" href="https://github.com/Iam-Otieno/diabetes-score-predictor">View the code</a></div>
+      </div>
+    </article>
+    <article class="card" data-cat="models">
+      <div class="thumb art-model"><img src="images/stats-app.png" alt="The Statistical Analysis App running a test on a sample dataset" loading="lazy" onerror="this.remove()"><span class="status ">Open source</span></div>
+      <div class="card-body">
+        <h3>Statistical Analysis App</h3>
+        <p class="sum">A modular Streamlit app that runs quality checks and statistical tests on any CSV file.</p>
+        <ul class="chips"><li>Python</li><li>Streamlit</li><li>pandas</li><li>MIT licence</li></ul>
+        <button class="open" type="button" aria-haspopup="dialog">Read the case study</button>
+      </div>
+      <div class="case" hidden>
+        <h3>Statistical Analysis App</h3>
+        <p class="case-meta"><span class="status ">Open source</span><span class="case-stack">Python, Streamlit, pandas, MIT licence</span></p>
+        <h4>The problem</h4><p>Checking a new CSV file for quality and patterns takes the same repeated steps every time.</p><h4>What I built</h4><p>A Streamlit app for exploratory analysis of CSV files. The code is split into separate modules for loading data, cleaning, summaries, charts, statistical tests and transformations, so each part can be changed without breaking the rest.</p><h4>Limits</h4><p>It has no hosted demo yet, so you run it locally from the instructions in the README.</p>
+        <div class="case-links"><a class="btn small" href="https://github.com/Iam-Otieno/Statistical_Analysis_App">View the code</a></div>
+      </div>
+    </article>
+    <article class="card" data-cat="dashboards">
+      <div class="thumb art-dash"><img src="images/refugee-dashboard.png" alt="The Horn of Africa refugee and asylum dashboard" loading="lazy" onerror="this.remove()"><span class="status wip">In progress</span></div>
+      <div class="card-body">
+        <h3>Refugee and asylum flows in the Horn of Africa</h3>
+        <p class="sum">An Excel dashboard of refugee and asylum flows in the region, with a self-updating Python version on the way.</p>
+        <ul class="chips"><li>Excel</li><li>Python (planned)</li></ul>
+        <button class="open" type="button" aria-haspopup="dialog">Read the case study</button>
+      </div>
+      <div class="case" hidden>
+        <h3>Refugee and asylum flows in the Horn of Africa</h3>
+        <p class="case-meta"><span class="status wip">In progress</span><span class="case-stack">Excel, Python (planned)</span></p>
+        <h4>The problem</h4><p>Decision makers need to see how the burden of refugees and asylum seekers is shifting across countries in the region.</p><h4>What I built</h4><p>A working Excel dashboard of refugee and asylum seeker flows. It is updated by hand, so it is not real time.</p><h4>What comes next</h4><p>A Python version that refreshes itself on a schedule, the same way my Ebola tracker does. I will link it here when it is live.</p>
+        <div class="case-links"></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="approach" id="approach">
+  <h2>How I work</h2>
+  <div class="principles">
+    <div>
+      <h3>Check the total against an outside source.</h3>
+      <p>My Ebola tracker once showed double the real cases. Comparing it with published figures caught that, and the fix is in the history for anyone to read.</p>
+    </div>
+    <div>
+      <h3>Write the limits next to the result.</h3>
+      <p>A number without its caveats is easy to misuse. Each project here says what it cannot tell you.</p>
+    </div>
+    <div>
+      <h3>Automate what I will do more than twice.</h3>
+      <p>Daily data pulls, name cleaning and report snapshots run on a schedule, so my time goes on the questions.</p>
+    </div>
+  </div>
+</section>
+
+<section class="beyond" id="beyond">
+  <h2>Beyond the dashboard</h2>
+  <p class="lede">Not all my work happens in a spreadsheet. I write funding proposals, and I go to the places the data comes from.</p>
+  <div class="beyond-grid">
+    <div class="panel">
+      <h3>Proposals I have helped write</h3>
+      <ul>
+        <li><strong>A bioeconomy project funded by the European Union at more than 800,000 euros.</strong> I was part of the team that wrote the proposal. It is now run by a consortium of three Kenyan universities, two European universities, the national research fund and private sector partners.</li>
+        <li><strong>A proposal on academic evidence for waste to wealth projects in Kisumu.</strong> I wrote it for a development charity, and it reached the final interview.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Where I have worked in the field</h3>
+      <ul>
+        <li><strong>Kisumu and Nairobi.</strong> Led 10 research assistants on a public transport study.</li>
+        <li><strong>Murang'a and Kericho.</strong> Site visits and a two day assignment on waste, each with a written report.</li>
+        <li><strong>Tana River.</strong> Fieldwork for a climate action study.</li>
+        <li><strong>Kisumu County.</strong> Household survey fieldwork.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-grid">
+    <div>
+      <h2>About</h2>
+      <p>I am a Research and Data Scientist based in Nairobi City, Kenya. My work sits across research, monitoring and evaluation, and data systems, and I care most about the moment a number turns into a decision.</p>
+      <p>I like projects where the data is imperfect, because that is where careful work matters. My Ebola tracker flags reporting gaps and downward revisions instead of hiding them, and its README lists the limitations next to the results.</p>
+      <p>I work in English, Swahili and Dholuo.</p>
+    </div>
+    <div class="about-side">
+      <h3>Where I have worked with data</h3>
+      <ul>
+        <li>Public health surveillance</li>
+        <li>Humanitarian displacement data</li>
+        <li>Circular economy and waste</li>
+        <li>Training and programme monitoring</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <h2>Skills and tools</h2>
+  <div class="skill-grid">
+    <div><h3>Analysis</h3><ul class="chips"><li>Python</li><li>SQL</li><li>Excel</li><li>Power BI</li><li>Statistical testing</li><li>Exploratory analysis</li><li>Predictive modelling</li></ul></div>
+    <div><h3>Data engineering</h3><ul class="chips"><li>Automated pipelines</li><li>GitHub Actions</li><li>Data quality checks</li><li>Database design</li><li>Data warehousing concepts</li><li>FastAPI</li><li>Docker</li><li>Git and GitHub</li></ul></div>
+    <div><h3>Dashboards</h3><ul class="chips"><li>Streamlit</li><li>Power BI</li><li>Excel</li><li>Google Sheets</li><li>DHIS2</li></ul></div>
+    <div><h3>Spatial</h3><ul class="chips"><li>GIS and mapping</li></ul></div>
+  </div>
+</section>
+
+<section class="creds" id="credentials">
+  <h2>Training and credentials</h2>
+  <p class="lede">The degree comes first. The short courses below it are the ones that back up the tools on this page.</p>
+  <div class="creds-grid">
+    <div class="creds-col">
+      <div class="panel">
+        <h3>Degree</h3>
+        <ul>
+          <li><strong>BSc Environmental Studies (Community Development)</strong>Pwani University, November 2023, Second Class Honours (Upper Division)</li>
+          <li><strong>MSc Environmental Science</strong>Pwani University, in progress since October 2026</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Research, MEAL and training</h3>
+        <ul>
+          <li><strong>MEAL Essentials</strong>DisasterReady, January 2025</li>
+          <li><strong>Training of Trainers (ToT)</strong>Corporate Career Academy, February 2026</li>
+          <li><strong>Africa Climate and Health Data Capacity Accelerator Network, Cohort 3</strong>Global Partnership for Sustainable Development Data, 2025</li>
+          <li><strong>Human Subjects Research (Basic/Refresher)</strong>CITI Program, valid to April 2026</li>
+          <li><strong>Research Consultancy Trainee</strong>CREMES Research Mentorship Program, May 2025 to January 2026</li>
+        </ul>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Data engineering and databases</h3>
+      <ul>
+        <li><strong>Associate Data Engineer</strong>DataCamp, June 2026</li>
+        <li><strong>Database Design</strong>DataCamp, June 2026</li>
+        <li><strong>Introduction to Relational Database in SQL</strong>DataCamp, May 2026</li>
+        <li><strong>Introduction to Snowflake SQL</strong>DataCamp, June 2026</li>
+        <li><strong>Data Warehousing Concepts</strong>DataCamp, June 2026</li>
+        <li><strong>Understanding Cloud Computing</strong>DataCamp, June 2026</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Dashboards and field data</h3>
+      <ul>
+        <li><strong>Analyzing and Visualizing Data with Microsoft Power BI</strong>ICT Authority, July 2026</li>
+        <li><strong>Understanding Data Visualization</strong>DataCamp, June 2026</li>
+        <li><strong>Introduction to DHIS2</strong>DHIS2 Online Academy, July 2026</li>
+        <li><strong>KoboToolbox for Beginners</strong>Data for Development, August 2026</li>
+      </ul>
+    </div>
+  </div>
+  <p class="creds-note"><a href="https://www.linkedin.com/in/john-otieno26/details/certifications/">See every certificate with its credential ID on LinkedIn</a></p>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-in">
+    <div>
+      <h2>Have a question that needs evidence?</h2>
+      <p>I am open to roles and projects in research, monitoring and evaluation, and data analysis. Email is the quickest way to reach me.</p>
+    </div>
+    <div class="contact-actions">
+      <a class="btn primary big" href="mailto:otienojohn.sm@gmail.com">Email me</a>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/john-otieno26">LinkedIn</a></li>
+        <li><a href="https://github.com/Iam-Otieno">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year">2026</span> John Otieno, Nairobi City, Kenya</p>
+  <a href="#top">Back to top</a>
+</footer>
+
+<dialog id="case" aria-labelledby="case-title">
+  <button class="close" type="button" aria-label="Close case study">Close</button>
+  <div id="case-content"></div>
+</dialog>
+
+<script>
+(function () {
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Project filters
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  var count = document.getElementById('count');
+  function apply(key) {
+    var shown = 0;
+    cards.forEach(function (c) {
+      var ok = key === 'all' || c.getAttribute('data-cat').split(' ').indexOf(key) !== -1;
+      c.hidden = !ok;
+      if (ok) shown++;
+    });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-filter') === key ? 'true' : 'false'); });
+    count.textContent = key === 'all' ? '' : 'Showing ' + shown + ' of ' + cards.length + ' projects';
+  }
+  buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-filter')); }); });
+
+  // Case study dialog
+  var dlg = document.getElementById('case');
+  var content = document.getElementById('case-content');
+  var lastBtn = null;
+  document.querySelectorAll('.open').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      lastBtn = btn;
+      var src = btn.closest('.card').querySelector('.case');
+      content.innerHTML = src.innerHTML;
+      var h = content.querySelector('h3'); if (h) h.id = 'case-title';
+      if (typeof dlg.showModal === 'function') { dlg.showModal(); } else { dlg.setAttribute('open', ''); }
+      dlg.scrollTop = 0;
+    });
+  });
+  dlg.querySelector('.close').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('close', function () { if (lastBtn) lastBtn.focus(); });
+
+  // Highlight the nav link for the section in view
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav a[href^="#"]:not(.nav-cta)'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id); });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['work', 'approach', 'about', 'skills'].forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
